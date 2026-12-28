@@ -1,6 +1,6 @@
 const { default: mongoose } = require("mongoose");
 
-const studentSchema = mongoose.Schema({
+const userSchema = mongoose.Schema({
     fullName:{
         type:String,
         required:true
@@ -14,13 +14,17 @@ const studentSchema = mongoose.Schema({
         type:String,
         required:true
     },
-    age:{
-        type:String
-    },
     gender:{
         type:String
+    },
+    age:{
+        type:Number
+    },
+    address:{
+        type:Array,
+        default:[]
     }
 })
 
-const Student = mongoose.model("Student",studentSchema);
-module.exports = Student;
+const User = mongoose.model("User",userSchema);
+module.exports = User
