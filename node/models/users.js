@@ -1,4 +1,6 @@
 const { default: mongoose } = require("mongoose");
+const { addressSchema } = require("./address");
+
 
 const userSchema = mongoose.Schema({
     fullName:{
@@ -21,8 +23,8 @@ const userSchema = mongoose.Schema({
         type:Number
     },
     address:{
-        type:Array,
-        default:[]
+        type:[addressSchema]
+
     }
 })
 

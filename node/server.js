@@ -10,7 +10,7 @@ app.get("/",(req,res)=>{
     res.send("Hello")
 })
 
-app.use("/user",userRouter)
+app.use("/students",userRouter)
 
 app.listen(8000,()=>{
     console.log("Server is running");
